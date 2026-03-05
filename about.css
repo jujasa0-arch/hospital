@@ -1,0 +1,166 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color:antiquewhite;
+    
+}
+
+  @media screen and (max-width: 480px) { }
+  @media screen and (max-width: 768px) { }
+ @media screen and (max-width: 1024px) { }
+
+.head{
+
+
+    width:100%;
+    color:brown;
+    font-size: 20px;
+    text-align: right;
+    background-color: #8fb3d9;
+    padding: 10px;
+    
+}
+.hr1{
+    height: 5px;
+    border: none;
+    border-radius: 5px;
+    background: linear-gradient(to left, blue.red);
+}
+.main{
+    width: 100%;
+    background-color: black;
+    background-position: centre;
+    background-size: cover;
+    height: 100%;
+    padding: 0px;
+    
+}
+
+.navbar{
+    width: 1200px;
+    height: 75px;
+    margin: auto;
+}
+
+.icon{
+    width: 200px;
+    float:left;
+    height: 70px;
+}
+
+.logo{
+    color:brown;
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding left: 35x;
+    float: :left;
+    padding-top:10px;
+}
+
+.manu{
+    width: 400px;
+    float: left;
+    height: 75px;
+}
+
+ul{
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ul li{
+    list-style: none;
+    margin-left: 62px;
+    margin-top: 27px;
+    font-size: 14px;
+}
+
+ul li a{
+    text-decoration: none;
+    color: #fff;
+    font-family: Verdana;
+    font-weight: bold;
+    transition: 0.4s ease-in-out;
+}
+
+ul li a:hover{
+    text-decoration: underline;
+}
+footer{
+
+text-align: center;
+    padding: 20px; 
+    background-color: #333;
+    color: white; 
+    width: 100%;
+    position: absolute;
+    margin-top: 100px;
+    } 
+
+    .logo1 img{
+        float:left;
+        width: 75px;
+        height: auto;
+
+    }
+
+     .logo img{
+        float:right;
+        width: 65px;
+        height: auto;
+     }
+
+.homepg img{
+            margin-top: 30px;
+            margin-left: 80px;
+            padding-left: 50;
+            border-radius: 10px;
+          
+        }
+
+        .paragraph1{
+            padding-top: 30px;
+            width:88%;
+             margin-left: 80px;
+             background-color: lightgray;
+             border-radius: 10px;
+
+            
+        }
+
+        .homepg h2{
+            margin-top: 20px;
+            margin-left: 80px;
+            color: maroon;
+
+        }
+    
+
+        .paragraph1 h3{
+            padding: 20px;
+            color: maroon;
+        }
+.mission{
+    padding-top: 30px;
+    width:30%;
+    margin-left: 80px;
+}
+
+.mission h1{
+    color: maroon;
+}
+.vision{
+    padding-top: 30px;
+    width:30%;
+    margin-left: 80px;
+}
+
+.vision h1{
+    color: maroon;
+}
